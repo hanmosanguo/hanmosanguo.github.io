@@ -78,6 +78,12 @@
   "ja": "トップ",
   "zh-Hans": "首页"
  },
+ "nav.news": {
+  "zh-Hant": "戰報",
+  "zh-Hans": "战报",
+  "en": "News",
+  "ja": "ニュース"
+ },
  "nav.menu": {
   "zh-Hant": "選單",
   "en": "Menu",
@@ -755,5 +761,89 @@
   "zh-Hans": "关注官方账号",
   "en": "Follow us",
   "ja": "公式アカウント"
+ },
+ "news.eyebrow": {
+  "zh-Hant": "最新戰報",
+  "zh-Hans": "最新战报",
+  "en": "Latest News",
+  "ja": "最新ニュース"
+ },
+ "news.title": {
+  "zh-Hant": "捷報傳來",
+  "zh-Hans": "捷报传来",
+  "en": "Word from the front",
+  "ja": "戦地より捷報"
+ },
+ "news.1.date": {
+  "zh-Hant": "2026.12.01",
+  "zh-Hans": "2026.12.01",
+  "en": "Dec 1, 2026",
+  "ja": "2026.12.01"
+ },
+ "news.1.t": {
+  "zh-Hant": "台灣 App Store 策略類付費遊戲第 1 名",
+  "zh-Hans": "台湾 App Store 策略类付费游戏第 1 名",
+  "en": "#1 in Taiwan App Store paid Strategy games",
+  "ja": "台湾App Store 有料ストラテジーゲーム1位"
+ },
+ "news.1.d": {
+  "zh-Hant": "12 月 1 日，《漢末萬人敵》登上台灣 App Store 付費遊戲第 5 名，並拿下策略類付費遊戲第 1 名。一個人開發的作品能走到這裡，謝謝每一位玩家！",
+  "zh-Hans": "12 月 1 日，《汉末万人敌》登上台湾 App Store 付费游戏第 5 名，并拿下策略类付费游戏第 1 名。一个人开发的作品能走到这里，谢谢每一位玩家！",
+  "en": "On December 1, Ten Thousand Foes reached #5 among all paid games on Taiwan's App Store and #1 in the paid Strategy category. Thank you to every player for getting a solo-made game this far!",
+  "ja": "12月1日、『漢末萬人敵』が台湾App Storeの有料ゲームで5位、有料ストラテジーカテゴリで1位になりました。個人開発の作品をここまで押し上げてくださった皆さん、本当にありがとうございます！"
+ },
+ "news.1.alt": {
+  "zh-Hant": "台灣 App Store 策略類付費遊戲排行榜，《漢末萬人敵》第 1 名",
+  "zh-Hans": "台湾 App Store 策略类付费游戏排行榜，《汉末万人敌》第 1 名",
+  "en": "Taiwan App Store paid Strategy chart with Ten Thousand Foes at #1",
+  "ja": "台湾App Store 有料ストラテジーランキングで1位の『漢末萬人敵』"
+ },
+ "news.2.date": {
+  "zh-Hant": "2026.11.29",
+  "zh-Hans": "2026.11.29",
+  "en": "Nov 29, 2026",
+  "ja": "2026.11.29"
+ },
+ "news.2.t": {
+  "zh-Hant": "日本獨立遊戲新聞「ぺも速報」介紹",
+  "zh-Hans": "日本独立游戏新闻「ぺも速報」介绍",
+  "en": "Featured by Japanese indie news site Pemo Sokuho",
+  "ja": "「ぺも速報」で紹介されました"
+ },
+ "news.2.d": {
+  "zh-Hant": "〈開発なう持ち込み vol.17〉介紹了 6 款獨立遊戲，《漢末萬人敵》是其中之一：「用關羽、趙雲殺進黃巾大軍的三國割草」。",
+  "zh-Hans": "〈開発なう持ち込み vol.17〉介绍了 6 款独立游戏，《汉末万人敌》是其中之一：「用关羽、赵云杀进黄巾大军的三国割草」。",
+  "en": "Their \"Kaihatsu Now Mochikomi vol.17\" roundup featured six indie games, including Ten Thousand Foes: \"a Three Kingdoms survivor where Guan Yu and Zhao Yun charge into the Yellow Turban horde.\"",
+  "ja": "「開発なう持ち込み vol.17」で紹介された6作品のひとつに『漢末萬人敵』が選ばれました。「関羽・趙雲で黄巾の大軍に突っ込む三国志サバイバー」。"
+ },
+ "news.2.link": {
+  "zh-Hant": "閱讀報導",
+  "zh-Hans": "阅读报道",
+  "en": "Read the article",
+  "ja": "記事を読む"
+ },
+ "news.3.date": {
+  "zh-Hant": "2026.11",
+  "zh-Hans": "2026.11",
+  "en": "Nov 2026",
+  "ja": "2026.11"
+ },
+ "news.3.t": {
+  "zh-Hant": "iPhone／Mac 版正式上架",
+  "zh-Hans": "iPhone／Mac 版正式上架",
+  "en": "Out now on iPhone and Mac",
+  "ja": "iPhone／Mac版 配信開始"
+ },
+ "news.3.d": {
+  "zh-Hant": "《漢末萬人敵》已在 App Store 與 Mac App Store 上架。買斷制、無廣告、無內購，可離線遊玩。",
+  "zh-Hans": "《汉末万人敌》已在 App Store 与 Mac App Store 上架。买断制、无广告、无内购，可离线游玩。",
+  "en": "Ten Thousand Foes is available on the App Store and Mac App Store. One-time purchase, no ads, no in-app purchases, playable offline.",
+  "ja": "『漢末萬人敵』はApp StoreとMac App Storeで配信中です。買い切り・広告なし・アプリ内課金なし、オフラインでも遊べます。"
+ },
+ "news.3.link": {
+  "zh-Hant": "前往 App Store",
+  "zh-Hans": "前往 App Store",
+  "en": "View on the App Store",
+  "ja": "App Storeで見る"
  }
 }
