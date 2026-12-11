@@ -114,6 +114,12 @@
   "ja": "シングルプレイ・オフライン・買い切り・広告なし",
   "zh-Hans": "单人・离线・买断制・无广告"
  },
+ "hero.price": {
+  "zh-Hant": "NT$150（12/20 前特價 NT$90）",
+  "en": "NT$150 (sale NT$90 until Dec 20)",
+  "ja": "NT$150（12/20まで特価 NT$90）",
+  "zh-Hans": "NT$150（12/20 前特价 NT$90）"
+ },
  "btn.discord": {
   "zh-Hant": "加入 Discord",
   "en": "Join our Discord",
