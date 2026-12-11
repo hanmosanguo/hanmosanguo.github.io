@@ -121,10 +121,10 @@
   "zh-Hans": "加入 Discord"
  },
  "btn.platforms": {
-  "zh-Hant": "平台：即將推出",
-  "en": "Platforms: Coming Soon",
-  "ja": "対応機種：近日発売",
-  "zh-Hans": "平台：即将推出"
+  "zh-Hant": "App Store 下載",
+  "en": "Download on the App Store",
+  "ja": "App Store でダウンロード",
+  "zh-Hans": "App Store 下载"
  },
  "btn.trailer": {
   "zh-Hant": "觀看開場影片",
@@ -553,10 +553,10 @@
   "zh-Hans": "与天下主公共商破贼之策"
  },
  "comm.desc": {
-  "zh-Hant": "在 Discord 交流戰術與配裝、分享精彩戰績、回報問題，並第一時間得知上市消息。",
-  "en": "Trade tactics and builds, show off your best runs, report bugs and be the first to hear about the launch — on Discord.",
-  "ja": "Discord で戦術や構成を語り合い、戦績を共有し、不具合を報告し、発売情報をいち早く受け取ろう。",
-  "zh-Hans": "在 Discord 交流战术与配装、分享精彩战绩、回报问题，并第一时间得知上市消息。"
+  "zh-Hant": "在 Discord 交流戰術與配裝、分享精彩戰績、回報問題，並第一時間得知更新消息。",
+  "en": "Trade tactics and builds, show off your best runs, report bugs and be the first to hear about updates — on Discord.",
+  "ja": "Discord で戦術や構成を語り合い、戦績を共有し、不具合を報告し、アップデート情報をいち早く受け取ろう。",
+  "zh-Hans": "在 Discord 交流战术与配装、分享精彩战绩、回报问题，并第一时间得知更新消息。"
  },
  "comm.fb.t": {
   "zh-Hant": "意見回饋",
@@ -577,10 +577,10 @@
   "zh-Hans": "平台与售价"
  },
  "plat.title": {
-  "zh-Hant": "即將推出",
-  "en": "Coming soon",
-  "ja": "近日発売",
-  "zh-Hans": "即将推出"
+  "zh-Hant": "現已上架",
+  "en": "Available now",
+  "ja": "好評配信中",
+  "zh-Hans": "现已上架"
  },
  "plat.price": {
   "zh-Hant": "作者生日特價延長 NT$90（至 12/20，原價 NT$150）・買斷制",
