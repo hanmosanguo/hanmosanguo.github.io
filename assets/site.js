@@ -103,3 +103,19 @@ const SITE = {
     }
   });
 })();
+/* series:js */
+(function () {
+  'use strict';
+  // 系列連結（系列列、系列卡片、頁尾）自動帶 ?lang=目前語言；兩站同網域也共用 localStorage 的 hm_lang
+  function upd() {
+    var l = document.documentElement.lang;
+    document.querySelectorAll('a[data-series-href]').forEach(function (a) {
+      try { var u = new URL(a.getAttribute('data-series-href'), location.href); u.searchParams.set('lang', l); a.href = u.href; } catch (e) {}
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    upd();
+    if (window.MutationObserver) new MutationObserver(upd).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  });
+})();
+/* /series:js */

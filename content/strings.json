@@ -845,5 +845,155 @@
   "zh-Hans": "前往 App Store",
   "en": "View on the App Store",
   "ja": "App Storeで見る"
+ },
+ "series.label": {
+  "zh-Hant": "漢末萬人敵 系列",
+  "zh-Hans": "汉末万人敌 系列",
+  "en": "Ten Thousand Foes series",
+  "ja": "漢末万人敵 シリーズ"
+ },
+ "series.label_short": {
+  "zh-Hant": "系列",
+  "zh-Hans": "系列",
+  "en": "Series",
+  "ja": "シリーズ"
+ },
+ "series.eyebrow": {
+  "zh-Hant": "漢末萬人敵 系列",
+  "zh-Hans": "汉末万人敌 系列",
+  "en": "Ten Thousand Foes series",
+  "ja": "漢末万人敵 シリーズ"
+ },
+ "series.title": {
+  "zh-Hant": "系列作品",
+  "zh-Hans": "系列作品",
+  "en": "The Series",
+  "ja": "シリーズ作品"
+ },
+ "series.here": {
+  "zh-Hant": "本篇",
+  "zh-Hans": "本篇",
+  "en": "You are here",
+  "ja": "本作"
+ },
+ "series.visit": {
+  "zh-Hant": "前往官網",
+  "zh-Hans": "前往官网",
+  "en": "Official site",
+  "ja": "公式サイトへ"
+ },
+ "series.released": {
+  "zh-Hant": "發售中",
+  "zh-Hans": "发售中",
+  "en": "Out now",
+  "ja": "配信中"
+ },
+ "series.teaser": {
+  "zh-Hant": "敬請期待",
+  "zh-Hans": "敬请期待",
+  "en": "Coming soon",
+  "ja": "乞うご期待"
+ },
+ "series.teaser_short": {
+  "zh-Hant": "敬請期待",
+  "zh-Hans": "敬请期待",
+  "en": "Soon",
+  "ja": "乞うご期待"
+ },
+ "series.ep1.no": {
+  "zh-Hant": "第一篇",
+  "zh-Hans": "第一篇",
+  "en": "Part I",
+  "ja": "第一篇"
+ },
+ "series.ep1.no_short": {
+  "zh-Hant": "第一篇",
+  "zh-Hans": "第一篇",
+  "en": "I",
+  "ja": "第一篇"
+ },
+ "series.ep1.name": {
+  "zh-Hant": "黃巾篇",
+  "zh-Hans": "黄巾篇",
+  "en": "Yellow Turban Rebellion",
+  "ja": "黄巾の乱"
+ },
+ "series.ep1.short": {
+  "zh-Hant": "黃巾篇",
+  "zh-Hans": "黄巾篇",
+  "en": "Yellow Turbans",
+  "ja": "黄巾の乱"
+ },
+ "series.ep1.line": {
+  "zh-Hant": "黃巾作亂！操控關羽、趙雲，沿路紮營、抽卡升級武技，一路殺到張角城，撐過三十波黃巾大軍。",
+  "zh-Hans": "黄巾作乱！操控关羽、赵云，沿路扎营、抽卡升级武技，一路杀到张角城，撑过三十波黄巾大军。",
+  "en": "The Yellow Turbans have risen! Lead Guan Yu or Zhao Yun, pitch camps, draft upgrade cards and survive 30 waves all the way to Zhang Jiao's fortress.",
+  "ja": "黄巾賊が蜂起！関羽・趙雲を操り、陣を張りカードで武技を鍛え、張角の城まで三十波の黄巾大軍を生き延びよ。"
+ },
+ "series.ep1.platforms": {
+  "zh-Hant": "iPhone・iPad・Mac",
+  "zh-Hans": "iPhone・iPad・Mac",
+  "en": "iPhone · iPad · Mac",
+  "ja": "iPhone・iPad・Mac"
+ },
+ "series.ep1.store": {
+  "zh-Hant": "App Store 下載",
+  "zh-Hans": "App Store 下载",
+  "en": "Get it on the App Store",
+  "ja": "App Storeで入手"
+ },
+ "series.ep2.no": {
+  "zh-Hant": "第二篇",
+  "zh-Hans": "第二篇",
+  "en": "Part II",
+  "ja": "第二篇"
+ },
+ "series.ep2.no_short": {
+  "zh-Hant": "第二篇",
+  "zh-Hans": "第二篇",
+  "en": "II",
+  "ja": "第二篇"
+ },
+ "series.ep2.name": {
+  "zh-Hant": "諸侯勤王",
+  "zh-Hans": "诸侯勤王",
+  "en": "Lords of the Han",
+  "ja": "諸侯勤王"
+ },
+ "series.ep2.short": {
+  "zh-Hant": "諸侯勤王",
+  "zh-Hans": "诸侯勤王",
+  "en": "Lords of the Han",
+  "ja": "諸侯勤王"
+ },
+ "series.ep2.line": {
+  "zh-Hant": "黃巾雖平，董卓亂政！率孫堅、張飛，牽著諸侯派來的阿貓阿狗，闖過汜水關、虎牢關，直搗董卓魔宴。",
+  "zh-Hans": "黄巾虽平，董卓乱政！率孙坚、张飞，牵着诸侯派来的阿猫阿狗，闯过汜水关、虎牢关，直捣董卓魔宴。",
+  "en": "The Yellow Turbans are crushed, but Dong Zhuo now rules the court. Lead Sun Jian or Zhang Fei through Sishui and Hulao Pass and crash Dong Zhuo's demon feast.",
+  "ja": "黄巾は平らげたが、今度は董卓が朝廷を乱す！孫堅・張飛を率い、汜水関・虎牢関を越えて董卓の魔宴へ斬り込め。"
+ },
+ "series.ep2.platforms": {
+  "zh-Hant": "iPhone・iPad・Mac",
+  "zh-Hans": "iPhone・iPad・Mac",
+  "en": "iPhone · iPad · Mac",
+  "ja": "iPhone・iPad・Mac"
+ },
+ "series.ep2.when": {
+  "zh-Hant": "2027 年推出",
+  "zh-Hans": "2027 年推出",
+  "en": "Coming in 2027",
+  "ja": "2027年配信予定"
+ },
+ "series.ep3.no": {
+  "zh-Hant": "第三篇",
+  "zh-Hans": "第三篇",
+  "en": "Part III",
+  "ja": "第三篇"
+ },
+ "series.ep3.no_short": {
+  "zh-Hant": "第三篇",
+  "zh-Hans": "第三篇",
+  "en": "III",
+  "ja": "第三篇"
  }
 }
