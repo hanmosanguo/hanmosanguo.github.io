@@ -115,10 +115,10 @@
   "zh-Hans": "单人・离线・买断制・无广告"
  },
  "hero.price": {
-  "zh-Hant": "NT$150（12/20 前特價 NT$90）",
-  "en": "NT$150 (sale NT$90 until Dec 20)",
-  "ja": "NT$150（12/20まで特価 NT$90）",
-  "zh-Hans": "NT$150（12/20 前特价 NT$90）"
+  "zh-Hant": "NT$90（原價 NT$150）",
+  "en": "NT$90 (was NT$150)",
+  "ja": "NT$90（定価 NT$150）",
+  "zh-Hans": "NT$90（原价 NT$150）"
  },
  "btn.discord": {
   "zh-Hant": "加入 Discord",
@@ -589,10 +589,10 @@
   "zh-Hans": "现已上架"
  },
  "plat.price": {
-  "zh-Hant": "作者生日特價延長 NT$90（至 12/20，原價 NT$150）・買斷制",
-  "en": "Sale extended until Dec 20 · one-time purchase",
-  "ja": "12/20までセール延長・買い切り",
-  "zh-Hans": "作者生日特价延长 NT$90（至 12/20，原价 NT$150）・买断制"
+  "zh-Hant": "NT$90（原價 NT$150）・買斷制",
+  "en": "NT$90 (was NT$150) · one-time purchase",
+  "ja": "NT$90（定価 NT$150）・買い切り",
+  "zh-Hans": "NT$90（原价 NT$150）・买断制"
  },
  "plat.soon": {
   "zh-Hant": "即將推出",
@@ -779,30 +779,6 @@
   "zh-Hans": "捷报传来",
   "en": "Word from the front",
   "ja": "戦地より捷報"
- },
- "news.0.date": {
-  "zh-Hant": "2026.12.18",
-  "zh-Hans": "2026.12.18",
-  "en": "Dec 18, 2026",
-  "ja": "2026.12.18"
- },
- "news.0.t": {
-  "zh-Hant": "下一位上陣的武將，你最期待誰？",
-  "zh-Hans": "下一位上阵的武将，你最期待谁？",
-  "en": "Which warrior do you want to see next?",
-  "ja": "次に出陣してほしい武将は？"
- },
- "news.0.d": {
-  "zh-Hant": "黃巾已平⋯⋯但亂世，才剛開始。到 Instagram、Facebook 或 Discord 留言告訴我們，你最想帶哪位武將上陣！",
-  "zh-Hans": "黄巾已平⋯⋯但乱世，才刚开始。到 Instagram、Facebook 或 Discord 留言告诉我们，你最想带哪位武将上阵！",
-  "en": "The Yellow Turbans have fallen... but the age of chaos has only begun. Tell us on Instagram, Facebook or Discord which warrior you'd lead into battle next!",
-  "ja": "黄巾の乱は平定された……だが乱世はまだ始まったばかり。次に率いたい武将を、Instagram・Facebook・Discordのコメントで教えてください！"
- },
- "news.0.link": {
-  "zh-Hant": "看預告並留言",
-  "zh-Hans": "看预告并留言",
-  "en": "Watch the teaser",
-  "ja": "予告を見る"
  },
  "news.1.date": {
   "zh-Hant": "2026.12.01",
