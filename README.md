@@ -1,6 +1,6 @@
 # 《漢末萬人敵》官方網站（靜態，GitHub Pages）
 
-整個 `website/` 資料夾（除了 `_shots/`）複製到 GitHub 倉庫根目錄即可上線，網址 `https://hanmosanguo.github.io/`。全部用相對路徑，沒有任何第三方腳本、追蹤或 Cookie；字型自帶（SIL OFL 授權檔在 `assets/fonts/`）。
+整個 `website/` 資料夾（除了 `_shots/`）複製到 GitHub 倉庫根目錄即可上線，網址 `https://hanmosanguo.github.io/`。全部用相對路徑，不用 Cookie；唯一第三方腳本是 GoatCounter 匿名流量統計（`src/_head.html`，後台 https://hanmosanguo.goatcounter.com）；字型自帶（SIL OFL 授權檔在 `assets/fonts/`）。
 
 | 頁面 | 用途 |
 |---|---|
