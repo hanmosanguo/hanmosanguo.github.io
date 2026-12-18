@@ -115,10 +115,10 @@
   "zh-Hans": "单人・离线・买断制・无广告"
  },
  "hero.price": {
-  "zh-Hant": "NT$90（原價 NT$150）",
-  "en": "NT$90 (was NT$150)",
-  "ja": "NT$90（定価 NT$150）",
-  "zh-Hans": "NT$90（原价 NT$150）"
+  "zh-Hant": "NT$150（12/20 前特價 NT$90）",
+  "en": "NT$150 (sale NT$90 until Dec 20)",
+  "ja": "NT$150（12/20まで特価 NT$90）",
+  "zh-Hans": "NT$150（12/20 前特价 NT$90）"
  },
  "btn.discord": {
   "zh-Hant": "加入 Discord",
@@ -589,10 +589,10 @@
   "zh-Hans": "现已上架"
  },
  "plat.price": {
-  "zh-Hant": "NT$90（原價 NT$150）・買斷制",
-  "en": "NT$90 (was NT$150) · one-time purchase",
-  "ja": "NT$90（定価 NT$150）・買い切り",
-  "zh-Hans": "NT$90（原价 NT$150）・买断制"
+  "zh-Hant": "作者生日特價延長 NT$90（至 12/20，原價 NT$150）・買斷制",
+  "en": "Sale extended until Dec 20 · one-time purchase",
+  "ja": "12/20までセール延長・買い切り",
+  "zh-Hans": "作者生日特价延长 NT$90（至 12/20，原价 NT$150）・买断制"
  },
  "plat.soon": {
   "zh-Hant": "即將推出",
