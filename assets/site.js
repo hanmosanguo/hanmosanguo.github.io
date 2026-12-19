@@ -10,7 +10,7 @@ const STORES = {
   steam: null,   // 例：'https://store.steampowered.com/app/XXXXXXX/'
   ios: null,     // 例：'https://apps.apple.com/app/idXXXXXXXXX'
   mac: null,     // Mac App Store（若和 iOS 同一個 App 記錄，可填同一個網址）
-  gplay: null,   // 例：'https://play.google.com/store/apps/details?id=XXXX'
+  gplay: 'https://play.google.com/store/apps/details?id=tw.hanmo',   // 12/19 Android 正式上架（使用者確認）
 };
 
 const SITE = {
