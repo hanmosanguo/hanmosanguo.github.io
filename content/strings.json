@@ -781,28 +781,28 @@
   "ja": "戦地より捷報"
  },
  "news.0.date": {
-  "zh-Hant": "2026.12.18",
-  "zh-Hans": "2026.12.18",
-  "en": "Dec 18, 2026",
-  "ja": "2026.12.18"
+  "zh-Hant": "2026.12.19",
+  "zh-Hans": "2026.12.19",
+  "en": "Dec 19, 2026",
+  "ja": "2026.12.19"
  },
  "news.0.t": {
-  "zh-Hant": "下一位上陣的武將，你最期待誰？",
-  "zh-Hans": "下一位上阵的武将，你最期待谁？",
-  "en": "Which warrior do you want to see next?",
-  "ja": "次に出陣してほしい武将は？"
+  "zh-Hant": "系列第二篇《諸侯勤王》上架！",
+  "zh-Hans": "系列第二篇《诸侯勤王》上架！",
+  "en": "Part II, Lords of the Han, is out now!",
+  "ja": "シリーズ第二篇『諸侯勤王』配信開始！"
  },
  "news.0.d": {
-  "zh-Hant": "黃巾已平⋯⋯但亂世，才剛開始。到 Instagram、Facebook 或 Discord 留言告訴我們，你最想帶哪位武將上陣！",
-  "zh-Hans": "黄巾已平⋯⋯但乱世，才刚开始。到 Instagram、Facebook 或 Discord 留言告诉我们，你最想带哪位武将上阵！",
-  "en": "The Yellow Turbans have fallen... but the age of chaos has only begun. Tell us on Instagram, Facebook or Discord which warrior you'd lead into battle next!",
-  "ja": "黄巾の乱は平定された……だが乱世はまだ始まったばかり。次に率いたい武将を、Instagram・Facebook・Discordのコメントで教えてください！"
+  "zh-Hant": "昨天問大家最期待哪位武將——答案是江東猛虎孫堅、燕人張飛！董卓亂政、十八路諸侯會盟，卻只有你帶著阿貓阿狗殺到洛陽。iPhone／iPad／Mac 免費下載。",
+  "zh-Hans": "昨天问大家最期待哪位武将——答案是江东猛虎孙坚、燕人张飞！董卓乱政、十八路诸侯会盟，却只有你带着阿猫阿狗杀到洛阳。iPhone／iPad／Mac 免费下载。",
+  "en": "We asked which warrior you wanted next: meet Sun Jian, the Tiger of Jiangdong, and Zhang Fei! Eighteen warlords unite against Dong Zhuo, but only you march to Luoyang with a squad of dogs and cats. Free on iPhone, iPad and Mac.",
+  "ja": "次に出陣してほしい武将は――江東の虎・孫堅と燕人・張飛！董卓討伐に集った十八路諸侯、でも動くのはあなたと犬猫部隊だけ。iPhone／iPad／Macで基本無料。"
  },
  "news.0.link": {
-  "zh-Hant": "看預告並留言",
-  "zh-Hans": "看预告并留言",
-  "en": "Watch the teaser",
-  "ja": "予告を見る"
+  "zh-Hant": "App Store 免費下載",
+  "zh-Hans": "App Store 免费下载",
+  "en": "Get it free",
+  "ja": "App Storeで入手"
  },
  "news.1.date": {
   "zh-Hant": "2026.12.01",
@@ -1025,5 +1025,11 @@
   "zh-Hans": "第三篇",
   "en": "III",
   "ja": "第三篇"
+ },
+ "series.ep2.store": {
+  "zh-Hant": "App Store 免費下載",
+  "zh-Hans": "App Store 免费下载",
+  "en": "Free on the App Store",
+  "ja": "App Storeで無料入手"
  }
 }
